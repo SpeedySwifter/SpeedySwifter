@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, ich bin Sven 👋
 
-<!--
-**SpeedySwifter/SpeedySwifter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Freelance Full-Stack Developer** aus Stralsund mit Fokus auf moderne Webentwicklung.
 
-Here are some ideas to get you started:
+## Was ich mache
+- 🚀 Frontend-Entwicklung mit **React** & **TypeScript**
+- ⚙️ Backend mit **Node.js** & **WordPress**
+- 🎨 UI/UX mit **Tailwind CSS**
+- 📊 Performance-Optimierung & **Core Web Vitals**
+- 🔒 **IT-Security** & **DSGVO**-konforme Entwicklung
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+`React` `TypeScript` `JavaScript` `WordPress` `Node.js` `Tailwind CSS` `Git` `Docker` `Vite`
+
+## Aktuell
+- 🔭 Arbeite an: [hajer.dev](https://hajer.dev)
+- 🌱 Lerne: KI-Integration in Web-Apps
+- 💬 Frag mich über: React, TypeScript, WordPress Performance
+
+📫 **Kontakt:** sven@hajer.dev | [hajer.dev](https://hajer.dev)
